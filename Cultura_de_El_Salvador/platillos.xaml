@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Cultura_de_El_Salvador.platillos"
+             Title="platillos">
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+
+            <!-- Encabezado del Reporte -->
+            <Frame BackgroundColor="#8B0000" 
+                   CornerRadius="15" 
+                   Padding="20"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout>
+                    <Label Text="PLATILLOS TÍPICOS" 
+                           FontSize="28" 
+                           FontAttributes="Bold"
+                           TextColor="White"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Tarjeta 1: Pupusas -->
+            <Frame BackgroundColor="#ffffff" 
+                   CornerRadius="15" 
+                   Padding="15"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout Spacing="10">
+                    <Image Source="pupusas.jpeg" 
+                           HeightRequest="200"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="Las pupusas" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#8B0000"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="Las pupusas son el plato nacional por excelencia de El Salvador y un símbolo de identidad cultural. Se trata de una tortilla hecha a mano de masa de maíz o arroz, rellena con diversos ingredientes como queso, chicharrón, frijoles o una combinación de estos, conocida como pupusa revuelta. Se cocinan en un comal caliente hasta que el relleno se derrite y la masa se dora ligeramente, adquiriendo una textura suave por dentro y crujiente por fuera. Se acompañan tradicionalmente con curtido y salsa de tomate." 
+                           FontSize="15"
+                           TextColor="#333"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Tarjeta 2: Tamales -->
+            <Frame BackgroundColor="#ffffff" 
+                   CornerRadius="15" 
+                   Padding="15"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout Spacing="10">
+                    <Image Source="tamales.jpeg" 
+                           HeightRequest="200"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="Los tamales" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#8B0000"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="Los tamales se elaboran a base de masa de maíz, rellena típicamente con pollo o cerdo y una salsa de tomate. A diferencia de otros países, la masa se mezcla con manteca de cerdo y caldo para darle una textura esponjosa y un sabor único. Se envuelven en hojas de plátano y se atan con tiras de las mismas hojas antes de ser cocidos al vapor. Su preparación es un evento comunitario y familiar, especialmente durante las festividades navideñas y los fines de semana."
+                           FontSize="15"
+                           TextColor="#333"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Tarjeta 3: Atol de Elote -->
+            <Frame BackgroundColor="#ffffff" 
+                   CornerRadius="15" 
+                   Padding="15"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout Spacing="10">
+                    <Image Source="atol.jpeg" 
+                           HeightRequest="200"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="El atol de elote" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#8B0000"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="El atol de elote es una bebida tradicional salvadoreña, espesa y dulce, que se prepara a base de maíz tierno o elote. Se elabora rallando los granos de elote y cocinándolos con leche, canela, azúcar y, en ocasiones, un poco de almidón de maíz para espesar. El resultado es una bebida cremosa y reconfortante, de color amarillo pálido y con un sabor suave y característico al maíz fresco. Es una bebida muy popular que se consume caliente, especialmente en las mañanas o en las tardes lluviosas."
+                           FontSize="15"
+                           TextColor="#333"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

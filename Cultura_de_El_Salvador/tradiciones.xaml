@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Cultura_de_El_Salvador.tradiciones"
+             Title="tradiciones">
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+
+            <!-- Encabezado -->
+            <Frame BackgroundColor="#8B0000" 
+                   CornerRadius="15" 
+                   Padding="20"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout>
+                    <Label Text="FESTIVIDADES SALVADOREÑAS" 
+                           FontSize="28" 
+                           FontAttributes="Bold"
+                           TextColor="White"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Tarjeta 1: Día de la Cruz -->
+            <Frame BackgroundColor="#ffffff" 
+                   CornerRadius="15" 
+                   Padding="15"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout Spacing="10">
+                    <Image Source="dia_de_la_cruz.jpeg" 
+                           HeightRequest="200"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="El día de la cruz" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#8B0000"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="El Día de la Cruz se celebra el 3 de mayo en El Salvador y es una festividad que combina tradiciones indígenas y católicas. La celebración consiste en armar una cruz de madera (generalmente de jiote o bálsamo) y adornarla con papel de colores y flores. Esta cruz se coloca en un recipiente con agua y tierra, y se decora con frutas de la temporada, como nances, jocotes y mangos. La tradición incluye visitar las cruces que se han armado en los hogares y vecindarios, y los dueños ofrecen a los visitantes frutas, bebidas y comida típica, marcando así el inicio de la temporada de lluvias y las siembras." 
+                           FontSize="15"
+                           TextColor="#333"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Tarjeta 2: Talciguines -->
+            <Frame BackgroundColor="#ffffff" 
+                   CornerRadius="15" 
+                   Padding="15"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout Spacing="10">
+                    <Image Source="talciguines.jpeg" 
+                           HeightRequest="200"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="Los Talciguines de Texistepeque" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#8B0000"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="Los Talciguines son una tradición religiosa y cultural que se celebra en Texistepeque, Santa Ana, durante la Semana Santa, específicamente el Jueves Santo. La tradición consiste en la salida de un grupo de hombres que representan a los judíos y romanos que persiguieron a Jesús, vestidos con túnicas moradas o rojas, con los rostros cubiertos por máscaras de madera y portando lanzas y espadas de madera. Su función principal es custodiar y recorrer las calles del pueblo, buscando al Cristo Negro para arrestarlo y luego llevarlo a juicio."
+                           FontSize="15"
+                           TextColor="#333"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Tarjeta 3: Cofradía de las Flores -->
+            <Frame BackgroundColor="#ffffff" 
+                   CornerRadius="15" 
+                   Padding="15"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout Spacing="10">
+                    <Image Source="palmas.jpeg" 
+                           HeightRequest="200"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="La cofradía de las Flores y las Palmas" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#8B0000"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="La Cofradía de las Flores y las Palmas es una organización religiosa que se encarga de la logística de las celebraciones, pero su característica principal es la elaboración de impresionantes alfombras y arcos decorativos hechos con flores naturales, aserrín de colores y palmas. Estas decoraciones se colocan a lo largo del recorrido del cortejo del Santo Entierro el Viernes Santo. Para los habitantes, participar en la cofradía es un honor y una forma de expresar su fe, y la belleza de las alfombras atrae a numerosos visitantes que aprecian el esfuerzo y el color de esta manifestación cultural." 
+                           FontSize="15"
+                           TextColor="#333"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

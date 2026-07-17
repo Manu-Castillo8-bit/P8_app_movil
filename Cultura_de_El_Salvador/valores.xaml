@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Cultura_de_El_Salvador.valores"
+             Title="valores">
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+
+            <!-- Encabezado del Reporte -->
+            <Frame BackgroundColor="#8B0000" 
+                   CornerRadius="15" 
+                   Padding="20"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout>
+                    <Label Text="VALORES QUE DEBEMOS RECUPERAR" 
+                           FontSize="28" 
+                           FontAttributes="Bold"
+                           TextColor="White"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Tarjeta 1: Unidad Familiar -->
+            <Frame BackgroundColor="#ffffff" 
+                   CornerRadius="15" 
+                   Padding="15"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout Spacing="10">
+                    <Image Source="unidad_familiar.jpeg" 
+                           HeightRequest="200"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="La unidad familiar" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#8B0000"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="La familia es el núcleo principal de apoyo, protección y transmisión de valores. Las reuniones familiares, ya sean para celebrar un cumpleaños, o simplemente para compartir un domingo, son eventos de gran importancia que refuerzan los lazos afectivos y el sentido de pertenencia. Esta unión se manifiesta en el apoyo mutuo en tiempos difíciles y en la celebración conjunta de los logros. La familia es vista como un refugio y el lugar donde se aprenden las primeras lecciones de vida, respeto y solidaridad." 
+                           FontSize="15"
+                           TextColor="#333"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Tarjeta 2: La Cortesía -->
+            <Frame BackgroundColor="#ffffff" 
+                   CornerRadius="15" 
+                   Padding="15"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout Spacing="10">
+                    <Image Source="cortesia.jpeg" 
+                           HeightRequest="200"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="La cortesía" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#8B0000"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="La cortesía debe ser una característica profundamente arraigada en el comportamiento de los salvadoreños. Manifestándose a través del saludo cordial, el uso de palabras como buenos días, gracias, permiso y una sonrisa amable, como norma de interacción diaria. Las personas deben saludar al entrar a un lugar, incluso si no conocen a los presentes, y que se despidan con calidez al irse."
+                           FontSize="15"
+                           TextColor="#333"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Tarjeta 3: La Puntualidad -->
+            <Frame BackgroundColor="#ffffff" 
+                   CornerRadius="15" 
+                   Padding="15"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout Spacing="10">
+                    <Image Source="puntualidad.jpeg" 
+                           HeightRequest="200"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="La puntualidad" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#8B0000"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="En El Salvador a la hora de llegar a una reunión familiar, una fiesta o una cita informal, es común que exista un margen de tolerancia de 15 a 30 minutos, lo que se conoce coloquialmente como la hora salvadoreña. Sin embargo, ser puntual es señal de responsabilidad y profesionalismo. Aunque la hora salvadoreña es una característica cultural reconocida, existe una creciente conciencia sobre la importancia de ser puntual en todos los aspectos para ser más eficientes y respetuosos con el tiempo de los demás."
+                           FontSize="15"
+                           TextColor="#333"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Tarjeta 4: El Respeto -->
+            <Frame BackgroundColor="#ffffff" 
+                   CornerRadius="15" 
+                   Padding="15"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout Spacing="10">
+                    <Image Source="respeto.jpeg" 
+                           HeightRequest="200"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="El respeto" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#8B0000"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="El respeto es un valor que se manifiesta en múltiples aspectos de la vida diaria. En un trato respetuoso hacia los mayores, las autoridades y las figuras religiosas, utilizando un lenguaje formal y títulos como Don o Doña. También implica el respeto por las jerarquías familiares y sociales, y la consideración por las opiniones y el espacio de los demás. Fomentar el respeto mutuo es fundamental para la sociedad salvadoreña, ya que ayuda a mantener el orden social y las buenas relaciones interpersonales, creando un ambiente de confianza y comprensión entre las personas."
+                           FontSize="15"
+                           TextColor="#333"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

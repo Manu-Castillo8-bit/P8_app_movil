@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Cultura_de_El_Salvador.MainPage"
+             BackgroundImageSource="fondo.png">
+
+    <ScrollView>
+        <VerticalStackLayout VerticalOptions="Center" Padding="20">
+
+           
+
+            <!-- Botones en formato de cuadrícula responsiva -->
+            <Grid RowSpacing="15"
+                  ColumnSpacing="15"
+                  HorizontalOptions="Center">
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="80" />
+                    <RowDefinition Height="80" />
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="140" />
+                    <ColumnDefinition Width="140" />
+                </Grid.ColumnDefinitions>
+
+                <!-- Botón 1: Leyendas -->
+                <Button x:Name="btn_leyendas"
+                        Text="LEYENDAS" 
+                        Grid.Row="0" 
+                        Grid.Column="0"
+                        Clicked="OnCounterClicked"
+                        BackgroundColor="#040840"
+                        TextColor="White"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        CornerRadius="10"
+                        HeightRequest="80"
+                        VerticalOptions="Fill"
+                        HorizontalOptions="Fill"/>
+
+                <!-- Botón 2: Platillos -->
+                <Button x:Name="btn_platillos"
+                        Text="PLATILLOS" 
+                        Grid.Row="0" 
+                        Grid.Column="1"
+                        Clicked="btn_platillos_Clicked"
+                        BackgroundColor="#004C78"
+                        TextColor="White"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        CornerRadius="10"
+                        HeightRequest="80"
+                        VerticalOptions="Fill"
+                        HorizontalOptions="Fill"/>
+
+                <!-- Botón 3: Valores -->
+                <Button x:Name="btn_valores"
+                        Text="VALORES" 
+                        Grid.Row="1" 
+                        Grid.Column="0"
+                        Clicked="btn_valores_Clicked"
+                        BackgroundColor="#004C78"
+                        TextColor="White"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        CornerRadius="10"
+                        HeightRequest="80"
+                        VerticalOptions="Fill"
+                        HorizontalOptions="Fill"/>
+
+                <!-- Botón 4: Festividades -->
+                <Button x:Name="btn_festividades"
+                        Text="FESTIVIDADES" 
+                        Grid.Row="1" 
+                        Grid.Column="1"
+                        Clicked="btn_festividades_Clicked"
+                        BackgroundColor="#040840"
+                        TextColor="White"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        CornerRadius="10"
+                        HeightRequest="80"
+                        VerticalOptions="Fill"
+                        HorizontalOptions="Fill"/>
+
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

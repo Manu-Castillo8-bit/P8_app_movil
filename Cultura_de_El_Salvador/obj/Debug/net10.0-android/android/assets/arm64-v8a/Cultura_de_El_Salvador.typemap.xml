@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Cultura_de_El_Salvador" mvid="7ae224a94a764038bb831ec2a8bce15f">
+  <java-to-managed>
+    <entry java-name="crc64c5d5706c6ce7043e/MainActivity" managed-name="Cultura_de_El_Salvador.MainActivity, Cultura_de_El_Salvador" managed-type-token-id="33554442" />
+    <entry java-name="crc64c5d5706c6ce7043e/MainApplication" managed-name="Cultura_de_El_Salvador.MainApplication, Cultura_de_El_Salvador" managed-type-token-id="33554443" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64c5d5706c6ce7043e/MainActivity" managed-name="Cultura_de_El_Salvador.MainActivity, Cultura_de_El_Salvador" managed-type-token-id="33554442" />
+    <entry java-name="crc64c5d5706c6ce7043e/MainApplication" managed-name="Cultura_de_El_Salvador.MainApplication, Cultura_de_El_Salvador" managed-type-token-id="33554443" />
+  </managed-to-java>
+</api>

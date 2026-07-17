@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Cultura_de_El_Salvador.leyendas"
+             Title="Leyendas de El Salvador">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+
+            <!-- Encabezado del Reporte -->
+            <Frame BackgroundColor="#8B0000" 
+                   CornerRadius="15" 
+                   Padding="20"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout>
+                    <Label Text="📜 LEYENDAS" 
+                           FontSize="28" 
+                           FontAttributes="Bold"
+                           TextColor="White"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Tarjeta 1: El Cipitillo -->
+            <Frame BackgroundColor="#ffffff" 
+                   CornerRadius="15" 
+                   Padding="15"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout Spacing="10">
+                    <Image Source="cipitillo.jpeg" 
+                           HeightRequest="200"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="El cipitillo" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#8B0000"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="El Cipitio es un personaje legendario de la mitología salvadoreña, es un niño de aproximadamente diez años y un gran sombrero. Se caracteriza por tener los pies al revés y por ser un espíritu juguetón y travieso que disfruta gastar bromas a los adultos, especialmente a aquellos que se comportan mal o son infieles. Se dice que es el hijo de la Siguanaba." 
+                           FontSize="15"
+                           TextColor="#333"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Tarjeta 2: La Siguanaba -->
+            <Frame BackgroundColor="#ffffff" 
+                   CornerRadius="15" 
+                   Padding="15"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout Spacing="10">
+                    <Image Source="siguanaba.jpeg" 
+                           HeightRequest="200"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="La Siguanaba" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#8B0000"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="Se trata del espíritu de una mujer de cabello largo y desgreñado que se aparece a los hombres infieles, borrachos o que andan solos de noche, especialmente en los ríos y caminos solitarios. Su apariencia es engañosa, ya que de lejos parece una mujer hermosa y atractiva, pero al acercarse, su rostro se transforma en el de una yegua o una calavera, aterrorizando a sus víctimas. Se dice que es el castigo de una mujer que fue maltratada o que descuidó a su hijo, y ahora vaga sin descanso."
+                           FontSize="15"
+                           TextColor="#333"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Tarjeta 3: El Cadejo -->
+            <Frame BackgroundColor="#ffffff" 
+                   CornerRadius="15" 
+                   Padding="15"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout Spacing="10">
+                    <Image Source="el_cadejo.jpeg" 
+                           HeightRequest="200"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="El cadejo" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#8B0000"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="El Cadejo es un espíritu protector y, a la vez, un ente temible que se manifiesta en forma de un gran perro. Existen dos versiones de este ser: el Cadejo blanco, que es bueno y protege a los viajeros y borrachos de los peligros de la noche, y el Cadejo negro, que es malvado y ataca a las personas con malas intenciones. Ambos suelen aparecer en caminos oscuros y solitarios, y su presencia anuncia la cercanía de un peligro o una prueba." 
+                           FontSize="15"
+                           TextColor="#333"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Tarjeta 4: La Carreta Chillona -->
+            <Frame BackgroundColor="#ffffff" 
+                   CornerRadius="15" 
+                   Padding="15"
+                   Margin="0,0,0,10">
+                <VerticalStackLayout Spacing="10">
+                    <Image Source="carreta_chillona.jpeg" 
+                           HeightRequest="200"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="La carreta chillona" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#8B0000"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="Cuenta la historia de una carreta tirada por bueyes que recorre los caminos de El Salvador durante la noche de manera fantasmagórica. Se dice que su aparecimiento anuncia la muerte o una desgracia en el lugar donde se detiene. El sonido característico que produce, un chirrido o chillido agudo y lastimero de sus ejes sin engrasar, es lo que le da nombre y es el primer indicio de su cercanía." 
+                           FontSize="15"
+                           TextColor="#333"
+                           LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
